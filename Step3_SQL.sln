@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Step3_SQL", "Step3_SQL\Step3_SQL.csproj", "{4CE2765C-ABC2-4B51-9DB8-0190113E109D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{28D61678-2657-40DF-A7C5-54979B0F7C55}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4CE2765C-ABC2-4B51-9DB8-0190113E109D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CE2765C-ABC2-4B51-9DB8-0190113E109D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CE2765C-ABC2-4B51-9DB8-0190113E109D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CE2765C-ABC2-4B51-9DB8-0190113E109D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28D61678-2657-40DF-A7C5-54979B0F7C55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28D61678-2657-40DF-A7C5-54979B0F7C55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28D61678-2657-40DF-A7C5-54979B0F7C55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28D61678-2657-40DF-A7C5-54979B0F7C55}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD7A48C4-EA40-48C9-9A72-08F026E8674F}
+	EndGlobalSection
+EndGlobal
